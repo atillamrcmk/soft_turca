@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kurumsal Çözümler | Turcasoft Yazılım</title>
+  <meta name="description" content="Turcasoft kurumsal yazılım çözümleri: Diş Bilgi Yönetim Sistemi, Kalite Yönetim, Görev Yönetim, Arşiv Yönetim, Döküman Yönetim ve SQL Yedekleme." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .animate-up { opacity: 0; transform: translateY(28px); transition: opacity 0.55s ease, transform 0.55s ease; }
+    .animate-up.visible { opacity: 1; transform: translateY(0); }
+    .product-detail {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 48px;
+      align-items: center;
+      padding: 64px 0;
+      border-bottom: 1px solid var(--gray-200);
+    }
+    .product-detail:last-child { border-bottom: none; }
+    .product-detail.reverse { direction: rtl; }
+    .product-detail.reverse > * { direction: ltr; }
+    .product-detail__visual {
+      background: linear-gradient(135deg, var(--navy), var(--navy-mid));
+      border-radius: var(--radius-xl);
+      padding: 48px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 5rem;
+      aspect-ratio: 4/3;
+    }
+    .product-detail__features { display: flex; flex-direction: column; gap: 12px; margin-top: 24px; }
+    .product-detail__feature {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+    .product-detail__feature::before {
+      content: '✓';
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 20px;
+      height: 20px;
+      background: rgba(8,145,178,0.15);
+      color: var(--teal);
+      border-radius: 50%;
+      font-size: 0.7rem;
+      font-weight: 700;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+    @media (max-width: 768px) {
+      .product-detail { grid-template-columns: 1fr; gap: 32px; }
+      .product-detail.reverse { direction: ltr; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="navbar" role="banner">
+    <div class="container">
+      <div class="navbar__inner">
+        <a href="index.html" class="navbar__logo" aria-label="Turcasoft Ana Sayfa">
+          <div class="navbar__logo-icon" aria-hidden="true">TS</div>
+          <div class="navbar__logo-text">
+            <span class="navbar__logo-name">Turcasoft</span>
+            <span class="navbar__logo-sub">Yazılım Sanayi</span>
+          </div>
+        </a>
+        <nav class="navbar__nav" role="navigation" aria-label="Ana Menü">
+          <div class="nav-item"><a href="index.html" class="nav-link">Ana Sayfa</a></div>
+          <div class="nav-item"><a href="hakkimizda.html" class="nav-link">Hakkımızda</a></div>
+          <div class="nav-item"><a href="kurumsal-cozumler.html" class="nav-link active" aria-current="page">Kurumsal Çözümler</a></div>
+          <div class="nav-item"><a href="ticari-cozumler.html" class="nav-link">Ticari Çözümler</a></div>
+          <div class="nav-item"><a href="erp-cozumler.html" class="nav-link">ERP &amp; Özel</a></div>
+          <div class="nav-item"><a href="belgeler.html" class="nav-link">Belgeler</a></div>
+          <div class="nav-item"><a href="haberler.html" class="nav-link">Haberler</a></div>
+          <div class="nav-item"><a href="iletisim.html" class="nav-link">İletişim</a></div>
+        </nav>
+        <div class="navbar__actions">
+          <a href="tel:+903624372820" class="navbar__phone">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.68A2 2 0 012 .91h3a2 2 0 012 1.72c.12.96.36 1.9.71 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.9.35 1.85.59 2.81.71A2 2 0 0122 16.92z"/></svg>
+            0362 437 28 20
+          </a>
+          <a href="iletisim.html" class="btn btn-primary btn-nav">Demo Talep Et</a>
+        </div>
+        <button class="navbar__hamburger" aria-label="Menüyü aç"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-nav" aria-label="Mobil Menü" aria-hidden="true">
+    <a href="index.html">Ana Sayfa</a>
+    <a href="hakkimizda.html">Hakkımızda</a>
+    <a href="kurumsal-cozumler.html">Kurumsal Çözümler</a>
+    <a href="ticari-cozumler.html">Ticari Çözümler</a>
+    <a href="erp-cozumler.html">ERP &amp; Özel Çözümler</a>
+    <a href="belgeler.html">Belgeler &amp; Sertifikalar</a>
+    <a href="haberler.html">Haberler</a>
+    <a href="iletisim.html">İletişim</a>
+  </nav>
+
+  <main id="main-content">
+
+    <section class="page-hero">
+      <div class="container">
+        <span class="section-label page-hero__label">Yazılım Portföyü</span>
+        <h1 class="page-hero__title">Kurumsal Çözümler</h1>
+        <p class="page-hero__text">Kamu kurumları, sağlık tesisleri ve büyük ölçekli özel işletmeler için kapsamlı kurumsal yönetim yazılımları.</p>
+      </div>
+    </section>
+
+    <!-- Ürün Kartları -->
+    <section style="background: var(--gray-50); padding: 64px 0;">
+      <div class="container">
+        <div class="products-grid" style="grid-template-columns: repeat(3, 1fr);">
+
+          <a href="#dis-bilgi" class="product-card animate-up" style="text-decoration: none;">
+            <div class="product-card__icon" aria-hidden="true">🦷</div>
+            <h3 class="product-card__name">Diş Bilgi Yönetim Sistemi</h3>
+            <p class="product-card__desc">Kapsamlı diş kliniği otomasyon çözümü.</p>
+            <span class="product-card__tag tag-blue">Sağlık</span>
+          </a>
+
+          <a href="#kalite" class="product-card animate-up" style="text-decoration: none;">
+            <div class="product-card__icon" aria-hidden="true">✅</div>
+            <h3 class="product-card__name">Kalite Yönetim Sistemi</h3>
+            <p class="product-card__desc">ISO uyumlu kurumsal kalite süreçleri.</p>
+            <span class="product-card__tag tag-navy">Kurumsal</span>
+          </a>
+
+          <a href="#gorev" class="product-card animate-up" style="text-decoration: none;">
+            <div class="product-card__icon" aria-hidden="true">📋</div>
+            <h3 class="product-card__name">Görev Yönetim Sistemi</h3>
+            <p class="product-card__desc">Kurumsal görev ve süreç takibi.</p>
+            <span class="product-card__tag tag-navy">Kurumsal</span>
+          </a>
+
+          <a href="#arsiv" class="product-card animate-up" style="text-decoration: none;">
+            <div class="product-card__icon" aria-hidden="true">🗂️</div>
+            <h3 class="product-card__name">Arşiv Yönetim Sistemi</h3>
+            <p class="product-card__desc">Dijital ve fiziksel arşiv yönetimi.</p>
+            <span class="product-card__tag tag-navy">Kurumsal</span>
+          </a>
+
+          <a href="#dokuman" class="product-card animate-up" style="text-decoration: none;">
+            <div class="product-card__icon" aria-hidden="true">📄</div>
+            <h3 class="product-card__name">Döküman Yönetim Sistemi</h3>
+            <p class="product-card__desc">Kurumsal belge yaşam döngüsü yönetimi.</p>
+            <span class="product-card__tag tag-navy">Kurumsal</span>
+          </a>
+
+          <a href="#sql" class="product-card animate-up" style="text-decoration: none;">
+            <div class="product-card__icon" aria-hidden="true">💾</div>
+            <h3 class="product-card__name">SQL Yedekleyici</h3>
+            <p class="product-card__desc">Otomatik veritabanı yedekleme ve güvenlik.</p>
+            <span class="product-card__tag tag-teal">Altyapı</span>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Detaylı Ürün Açıklamaları -->
+    <section style="background: var(--white); padding: 32px 0 88px;">
+      <div class="container">
+
+        <div class="product-detail" id="dis-bilgi">
+          <div class="product-detail__visual" aria-hidden="true">🦷</div>
+          <div>
+            <span class="section-label">Sağlık Yazılımı</span>
+            <h2 class="section-title">Diş Bilgi Yönetim Sistemi</h2>
+            <p style="color: var(--text-muted); line-height: 1.7; margin-bottom: 8px; font-size: 0.95rem;">
+              Diş klinikleri ve hastane diş servislerine özel olarak geliştirilen kapsamlı hasta ve süreç yönetim sistemi. Hem özel hem de kamu diş hastanelerinde başarıyla kullanılmaktadır.
+            </p>
+            <div class="product-detail__features">
+              <div class="product-detail__feature">Hasta kayıt, takip ve muayene geçmişi yönetimi</div>
+              <div class="product-detail__feature">Randevu planlama ve hatırlatma sistemi</div>
+              <div class="product-detail__feature">Tedavi planı oluşturma ve takibi</div>
+              <div class="product-detail__feature">Faturalama ve döner sermaye entegrasyonu</div>
+              <div class="product-detail__feature">Dijital röntgen görüntü arşivi</div>
+              <div class="product-detail__feature">Çoklu doktor / klinik desteği</div>
+            </div>
+            <div style="margin-top: 28px; display: flex; gap: 12px;">
+              <a href="iletisim.html" class="btn btn-primary">Demo Talep Et</a>
+              <a href="iletisim.html" class="btn btn-ghost">Teklif Al</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-detail reverse" id="kalite">
+          <div class="product-detail__visual" aria-hidden="true">✅</div>
+          <div>
+            <span class="section-label">Kalite Yönetimi</span>
+            <h2 class="section-title">Kalite Yönetim Sistemi</h2>
+            <p style="color: var(--text-muted); line-height: 1.7; margin-bottom: 8px; font-size: 0.95rem;">
+              ISO 9001 ve diğer kalite standartlarına uyumlu kurumsal kalite süreçleri ve dokümantasyon yönetim sistemi. Denetim hazırlığını kolaylaştırır, uygunsuzlukları takip eder.
+            </p>
+            <div class="product-detail__features">
+              <div class="product-detail__feature">ISO 9001:2015 uyumlu süreç yönetimi</div>
+              <div class="product-detail__feature">Uygunsuzluk kayıt ve takip modülü</div>
+              <div class="product-detail__feature">Düzeltici / önleyici faaliyet yönetimi</div>
+              <div class="product-detail__feature">İç denetim planlama ve sonuç raporlama</div>
+              <div class="product-detail__feature">Eğitim takip ve yetkinlik matrisi</div>
+              <div class="product-detail__feature">Müşteri memnuniyet anket ve analiz modülü</div>
+            </div>
+            <div style="margin-top: 28px; display: flex; gap: 12px;">
+              <a href="iletisim.html" class="btn btn-primary">Demo Talep Et</a>
+              <a href="iletisim.html" class="btn btn-ghost">Teklif Al</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-detail" id="gorev">
+          <div class="product-detail__visual" aria-hidden="true">📋</div>
+          <div>
+            <span class="section-label">İş Süreçleri</span>
+            <h2 class="section-title">Görev Yönetim Sistemi</h2>
+            <p style="color: var(--text-muted); line-height: 1.7; margin-bottom: 8px; font-size: 0.95rem;">
+              Kurumsal görev atama, takip ve raporlama platformu. Departmanlar arası görev koordinasyonunu sağlar, tamamlanma oranlarını anlık olarak izler.
+            </p>
+            <div class="product-detail__features">
+              <div class="product-detail__feature">Kişi ve departman bazlı görev atama</div>
+              <div class="product-detail__feature">Öncelik, son tarih ve durum takibi</div>
+              <div class="product-detail__feature">Anlık bildirim ve hatırlatma sistemi</div>
+              <div class="product-detail__feature">Yönetici kontrol paneli ve özet raporlar</div>
+              <div class="product-detail__feature">Görev tekrarlama ve şablon desteği</div>
+              <div class="product-detail__feature">Performans ve verimlilik raporlaması</div>
+            </div>
+            <div style="margin-top: 28px; display: flex; gap: 12px;">
+              <a href="iletisim.html" class="btn btn-primary">Demo Talep Et</a>
+              <a href="iletisim.html" class="btn btn-ghost">Teklif Al</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-detail reverse" id="arsiv">
+          <div class="product-detail__visual" aria-hidden="true">🗂️</div>
+          <div>
+            <span class="section-label">Arşiv Çözümü</span>
+            <h2 class="section-title">Arşiv Yönetim Sistemi</h2>
+            <p style="color: var(--text-muted); line-height: 1.7; margin-bottom: 8px; font-size: 0.95rem;">
+              Fiziksel ve dijital arşivlerinizi düzenli, erişilebilir ve güvenli bir şekilde yönetin. Mevzuata uygun saklama süreleri ve imha takibi.
+            </p>
+            <div class="product-detail__features">
+              <div class="product-detail__feature">Dijital ve fiziksel arşiv entegrasyonu</div>
+              <div class="product-detail__feature">Raf, dolap ve kutu bazlı konum takibi</div>
+              <div class="product-detail__feature">Yasal saklama süresi ve imha yönetimi</div>
+              <div class="product-detail__feature">Hızlı arama ve filtreleme özellikleri</div>
+              <div class="product-detail__feature">Kullanıcı yetki ve erişim kontrolü</div>
+              <div class="product-detail__feature">Barkod / QR kod ile etiketleme desteği</div>
+            </div>
+            <div style="margin-top: 28px; display: flex; gap: 12px;">
+              <a href="iletisim.html" class="btn btn-primary">Demo Talep Et</a>
+              <a href="iletisim.html" class="btn btn-ghost">Teklif Al</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-detail" id="dokuman">
+          <div class="product-detail__visual" aria-hidden="true">📄</div>
+          <div>
+            <span class="section-label">Belge Yönetimi</span>
+            <h2 class="section-title">Döküman Yönetim Sistemi</h2>
+            <p style="color: var(--text-muted); line-height: 1.7; margin-bottom: 8px; font-size: 0.95rem;">
+              Kurumsal belge yaşam döngüsünü dijitalleştiren, sürüm kontrolü ve onay akışı sunan güçlü döküman yönetim platformu.
+            </p>
+            <div class="product-detail__features">
+              <div class="product-detail__feature">Merkezi belge deposu ve kategorilendirme</div>
+              <div class="product-detail__feature">Sürüm kontrolü ve değişiklik geçmişi</div>
+              <div class="product-detail__feature">İmza/onay iş akışı yönetimi</div>
+              <div class="product-detail__feature">Dağıtım listesi ve okuma onayı takibi</div>
+              <div class="product-detail__feature">Tam metin arama desteği</div>
+              <div class="product-detail__feature">Rol tabanlı erişim yönetimi</div>
+            </div>
+            <div style="margin-top: 28px; display: flex; gap: 12px;">
+              <a href="iletisim.html" class="btn btn-primary">Demo Talep Et</a>
+              <a href="iletisim.html" class="btn btn-ghost">Teklif Al</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-detail reverse" id="sql">
+          <div class="product-detail__visual" aria-hidden="true">💾</div>
+          <div>
+            <span class="section-label">Altyapı Güvenliği</span>
+            <h2 class="section-title">SQL Yedekleyici</h2>
+            <p style="color: var(--text-muted); line-height: 1.7; margin-bottom: 8px; font-size: 0.95rem;">
+              Kritik kurumsal veritabanlarınızı otomatik olarak yedekleyen, güvenli depolayan ve raporlayan kapsamlı SQL yedekleme çözümü. Veri kaybına karşı güvenceniz.
+            </p>
+            <div class="product-detail__features">
+              <div class="product-detail__feature">Zamanlama tabanlı otomatik yedekleme</div>
+              <div class="product-detail__feature">Çoklu veritabanı desteği (MSSQL, MySQL)</div>
+              <div class="product-detail__feature">Şifreli yedek dosya oluşturma</div>
+              <div class="product-detail__feature">Yerel ve uzak depolama desteği</div>
+              <div class="product-detail__feature">Yedek başarı / hata e-posta bildirimleri</div>
+              <div class="product-detail__feature">Yedek doğrulama ve test geri yükleme</div>
+            </div>
+            <div style="margin-top: 28px; display: flex; gap: 12px;">
+              <a href="iletisim.html" class="btn btn-primary">Demo Talep Et</a>
+              <a href="iletisim.html" class="btn btn-ghost">Teklif Al</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="contact-cta">
+      <div class="contact-cta__bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="contact-cta__inner">
+          <div>
+            <h2 class="contact-cta__title">Kurumunuz İçin Özel Çözüm İster misiniz?</h2>
+            <p class="contact-cta__text">Mevcut ürünlerimizi kurumunuzun ihtiyaçlarına göre özelleştiriyor ya da sıfırdan geliştiriyoruz.</p>
+          </div>
+          <div class="contact-cta__actions">
+            <a href="iletisim.html" class="btn btn-primary">İletişime Geç</a>
+            <a href="iletisim.html" class="btn btn-outline">Demo Talep Et</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <div class="footer__logo">
+            <div class="footer__logo-icon" aria-hidden="true">TS</div>
+            <span class="footer__logo-name">Turcasoft Yazılım</span>
+          </div>
+          <p class="footer__brand-desc">Kamu, sağlık ve ticari işletmeler için %100 yerli, güvenilir yazılım çözümleri.</p>
+          <div class="footer__contact-items">
+            <div class="footer__contact-item">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>OMÜ Teknopark, Aksu Mah. Yurt Sok. No:165/1 Atakum, Samsun</span>
+            </div>
+            <div class="footer__contact-item">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.68A2 2 0 012 .91h3a2 2 0 012 1.72c.12.96.36 1.9.71 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.9.35 1.85.59 2.81.71A2 2 0 0122 16.92z"/></svg>
+              <a href="tel:+903624372820">+90 362 437 28 20</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer__col"><h3 class="footer__col-title">Kurumsal</h3><ul><li><a href="hakkimizda.html">Hakkımızda</a></li><li><a href="belgeler.html">Belgeler</a></li><li><a href="haberler.html">Haberler</a></li><li><a href="iletisim.html">İletişim</a></li></ul></div>
+        <div class="footer__col"><h3 class="footer__col-title">Çözümler</h3><ul><li><a href="kurumsal-cozumler.html">Kurumsal</a></li><li><a href="ticari-cozumler.html">Ticari</a></li><li><a href="erp-cozumler.html">ERP &amp; Özel</a></li></ul></div>
+        <div class="footer__col"><h3 class="footer__col-title">İletişim</h3><ul><li><a href="iletisim.html">Demo Talep Et</a></li><li><a href="tel:+903624372820">Bizi Arayın</a></li></ul></div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span id="current-year">2025</span> Turcasoft Yazılım Sanayi ve Ticaret Ltd. Şti.</span>
+        <div class="footer__bottom-links"><a href="#">Gizlilik Politikası</a><a href="#">KVKK</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

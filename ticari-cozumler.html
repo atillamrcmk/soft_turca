@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ticari Çözümler | Turcasoft Yazılım</title>
+  <meta name="description" content="Turcasoft ticari yazılım çözümleri: Nokta POS, Lokanta, Fast Food, Klinik Asistan, Yapı Denetim ve daha fazlası." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .animate-up { opacity: 0; transform: translateY(28px); transition: opacity 0.55s ease, transform 0.55s ease; }
+    .animate-up.visible { opacity: 1; transform: translateY(0); }
+    .comm-detail {
+      background: var(--white);
+      border: 1px solid var(--gray-200);
+      border-radius: var(--radius-xl);
+      padding: 40px;
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 32px;
+      margin-bottom: 24px;
+      transition: all var(--transition);
+    }
+    .comm-detail:hover { box-shadow: var(--shadow-lg); border-color: transparent; }
+    .comm-detail__icon-wrap {
+      width: 80px;
+      height: 80px;
+      background: linear-gradient(135deg, var(--navy), var(--navy-mid));
+      border-radius: var(--radius-lg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2.2rem;
+      flex-shrink: 0;
+    }
+    .comm-detail__features { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 16px; }
+    .comm-detail__feature {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+    .comm-detail__feature::before {
+      content: '•';
+      color: var(--teal);
+      font-weight: 700;
+    }
+    .nokta-highlight {
+      background: linear-gradient(135deg, var(--navy), var(--blue-accent));
+      border-radius: var(--radius-xl);
+      padding: 48px;
+      color: var(--white);
+      margin-bottom: 48px;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 40px;
+      align-items: center;
+    }
+    .nokta-highlight h2 { color: var(--white); font-size: 1.8rem; margin-bottom: 12px; }
+    .nokta-highlight p { color: rgba(255,255,255,0.7); font-size: 1rem; line-height: 1.7; }
+    .nokta-badge {
+      display: inline-block;
+      background: rgba(6,182,212,0.2);
+      border: 1px solid rgba(6,182,212,0.4);
+      color: var(--teal-light);
+      padding: 5px 14px;
+      border-radius: 100px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      margin-bottom: 16px;
+    }
+    @media (max-width: 768px) {
+      .comm-detail { grid-template-columns: 1fr; gap: 20px; }
+      .comm-detail__features { grid-template-columns: 1fr; }
+      .nokta-highlight { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="navbar" role="banner">
+    <div class="container">
+      <div class="navbar__inner">
+        <a href="index.html" class="navbar__logo" aria-label="Turcasoft Ana Sayfa">
+          <div class="navbar__logo-icon" aria-hidden="true">TS</div>
+          <div class="navbar__logo-text">
+            <span class="navbar__logo-name">Turcasoft</span>
+            <span class="navbar__logo-sub">Yazılım Sanayi</span>
+          </div>
+        </a>
+        <nav class="navbar__nav" role="navigation" aria-label="Ana Menü">
+          <div class="nav-item"><a href="index.html" class="nav-link">Ana Sayfa</a></div>
+          <div class="nav-item"><a href="hakkimizda.html" class="nav-link">Hakkımızda</a></div>
+          <div class="nav-item"><a href="kurumsal-cozumler.html" class="nav-link">Kurumsal Çözümler</a></div>
+          <div class="nav-item"><a href="ticari-cozumler.html" class="nav-link active" aria-current="page">Ticari Çözümler</a></div>
+          <div class="nav-item"><a href="erp-cozumler.html" class="nav-link">ERP &amp; Özel</a></div>
+          <div class="nav-item"><a href="belgeler.html" class="nav-link">Belgeler</a></div>
+          <div class="nav-item"><a href="haberler.html" class="nav-link">Haberler</a></div>
+          <div class="nav-item"><a href="iletisim.html" class="nav-link">İletişim</a></div>
+        </nav>
+        <div class="navbar__actions">
+          <a href="tel:+903624372820" class="navbar__phone">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.68A2 2 0 012 .91h3a2 2 0 012 1.72c.12.96.36 1.9.71 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.9.35 1.85.59 2.81.71A2 2 0 0122 16.92z"/></svg>
+            0362 437 28 20
+          </a>
+          <a href="iletisim.html" class="btn btn-primary btn-nav">Demo Talep Et</a>
+        </div>
+        <button class="navbar__hamburger" aria-label="Menüyü aç"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-nav" aria-label="Mobil Menü" aria-hidden="true">
+    <a href="index.html">Ana Sayfa</a>
+    <a href="hakkimizda.html">Hakkımızda</a>
+    <a href="kurumsal-cozumler.html">Kurumsal Çözümler</a>
+    <a href="ticari-cozumler.html">Ticari Çözümler</a>
+    <a href="erp-cozumler.html">ERP &amp; Özel Çözümler</a>
+    <a href="belgeler.html">Belgeler &amp; Sertifikalar</a>
+    <a href="haberler.html">Haberler</a>
+    <a href="iletisim.html">İletişim</a>
+  </nav>
+
+  <main id="main-content">
+
+    <section class="page-hero">
+      <div class="container">
+        <span class="section-label page-hero__label">Ticari Yazılımlar</span>
+        <h1 class="page-hero__title">Ticari Çözümler</h1>
+        <p class="page-hero__text">Perakende, gıda, inşaat ve sağlık sektöründeki ticari işletmeler için hazır ve özelleştirilebilir otomasyon sistemleri.</p>
+      </div>
+    </section>
+
+    <section style="background: var(--white); padding: 88px 0;">
+      <div class="container">
+
+        <!-- Nokta Öne Çıkan -->
+        <div class="nokta-highlight" id="nokta">
+          <div>
+            <span class="nokta-badge">⭐ Öne Çıkan Ürün</span>
+            <h2>Nokta V4 Perakende Satış Sistemi</h2>
+            <p>Mağaza, market ve perakende satış noktaları için geliştirilen güçlü POS çözümü. Stok, satış, faturalama ve müşteri yönetimini tek platformda sunar. Artık <strong>kiralama modeliyle</strong> de erişilebilir!</p>
+            <div style="margin-top: 24px; display: flex; gap: 12px; flex-wrap: wrap;">
+              <a href="iletisim.html" class="btn btn-primary">Demo Talep Et</a>
+              <a href="iletisim.html" class="btn btn-outline">Kiralama Fiyatları</a>
+            </div>
+          </div>
+          <div style="text-align: center;">
+            <div style="font-size: 5rem; margin-bottom: 16px;">🏪</div>
+            <div style="background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.2); border-radius: var(--radius-md); padding: 12px 20px; font-size: 0.85rem; color: rgba(255,255,255,0.8);">
+              Satın Alma veya Kiralama
+            </div>
+          </div>
+        </div>
+
+        <!-- Diğer ürünler -->
+        <div class="comm-detail animate-up" id="personel">
+          <div class="comm-detail__icon-wrap" aria-hidden="true">🕐</div>
+          <div>
+            <h3 style="font-size: 1.15rem; font-weight: 700; color: var(--navy-dark); margin-bottom: 8px;">Personel Devam Takip Kontrol Sistemi</h3>
+            <p style="font-size: 0.9rem; color: var(--text-muted); line-height: 1.7; margin-bottom: 16px;">Çalışanların giriş-çıkış saatlerini takip eden, puantaj ve bordro hazırlık süreçlerini kolaylaştıran kapsamlı insan kaynakları otomasyon çözümü.</p>
+            <div class="comm-detail__features">
+              <div class="comm-detail__feature">Kart / biyometrik giriş desteği</div>
+              <div class="comm-detail__feature">Otomatik puantaj hesaplama</div>
+              <div class="comm-detail__feature">Fazla mesai ve izin takibi</div>
+              <div class="comm-detail__feature">Bordro yazılım entegrasyonu</div>
+            </div>
+            <div style="margin-top: 20px;"><a href="iletisim.html" class="btn btn-ghost" style="padding: 9px 22px; font-size: 0.85rem;">Demo Talep Et</a></div>
+          </div>
+        </div>
+
+        <div class="comm-detail animate-up" id="yapi">
+          <div class="comm-detail__icon-wrap" aria-hidden="true">🏗️</div>
+          <div>
+            <h3 style="font-size: 1.15rem; font-weight: 700; color: var(--navy-dark); margin-bottom: 8px;">Yapı Denetim Otomasyonu</h3>
+            <p style="font-size: 0.9rem; color: var(--text-muted); line-height: 1.7; margin-bottom: 16px;">Yapı denetim firmaları için geliştirilmiş, kamu mevzuatına uyumlu kapsamlı denetim takip ve raporlama sistemi. İnşaat süreçlerini başından sonuna kadar yönetin.</p>
+            <div class="comm-detail__features">
+              <div class="comm-detail__feature">Şantiye ve proje takibi</div>
+              <div class="comm-detail__feature">Denetçi atama ve görüş yönetimi</div>
+              <div class="comm-detail__feature">Yasal rapor oluşturma</div>
+              <div class="comm-detail__feature">Faturalama entegrasyonu</div>
+            </div>
+            <div style="margin-top: 20px;"><a href="iletisim.html" class="btn btn-ghost" style="padding: 9px 22px; font-size: 0.85rem;">Demo Talep Et</a></div>
+          </div>
+        </div>
+
+        <div class="comm-detail animate-up" id="fastfood">
+          <div class="comm-detail__icon-wrap" aria-hidden="true">🍔</div>
+          <div>
+            <h3 style="font-size: 1.15rem; font-weight: 700; color: var(--navy-dark); margin-bottom: 8px;">Fast Food &amp; Lokanta Sistemi</h3>
+            <p style="font-size: 0.9rem; color: var(--text-muted); line-height: 1.7; margin-bottom: 16px;">Fast food zincirleri ve lokantalar için masa yönetimi, sipariş takibi, mutfak ekranı ve kasa entegrasyonu sunan tam kapsamlı restoran yazılımı.</p>
+            <div class="comm-detail__features">
+              <div class="comm-detail__feature">Dokunmatik ekran sipariş alma</div>
+              <div class="comm-detail__feature">Masa ve salon yönetimi</div>
+              <div class="comm-detail__feature">Mutfak görüntüleme ekranı</div>
+              <div class="comm-detail__feature">Anlık satış ve ciro raporları</div>
+            </div>
+            <div style="margin-top: 20px;"><a href="iletisim.html" class="btn btn-ghost" style="padding: 9px 22px; font-size: 0.85rem;">Demo Talep Et</a></div>
+          </div>
+        </div>
+
+        <div class="comm-detail animate-up">
+          <div class="comm-detail__icon-wrap" aria-hidden="true">🚚</div>
+          <div>
+            <h3 style="font-size: 1.15rem; font-weight: 700; color: var(--navy-dark); margin-bottom: 8px;">Alo Servis (Paket Sipariş)</h3>
+            <p style="font-size: 0.9rem; color: var(--text-muted); line-height: 1.7; margin-bottom: 16px;">Telefon ve online kanal üzerinden paket sipariş yönetimi, kurye takibi ve müşteri veri tabanı yönetimi sunan alo servis otomasyon sistemi.</p>
+            <div class="comm-detail__features">
+              <div class="comm-detail__feature">Müşteri adres kaydı ve otomatik doldurma</div>
+              <div class="comm-detail__feature">Sipariş takibi ve durum güncelleme</div>
+              <div class="comm-detail__feature">Kurye yönetimi ve rota planlama</div>
+              <div class="comm-detail__feature">SMS/bildirim gönderimi</div>
+            </div>
+            <div style="margin-top: 20px;"><a href="iletisim.html" class="btn btn-ghost" style="padding: 9px 22px; font-size: 0.85rem;">Demo Talep Et</a></div>
+          </div>
+        </div>
+
+        <div class="comm-detail animate-up">
+          <div class="comm-detail__icon-wrap" aria-hidden="true">🐟</div>
+          <div>
+            <h3 style="font-size: 1.15rem; font-weight: 700; color: var(--navy-dark); margin-bottom: 8px;">Balık Hali Otomasyonu</h3>
+            <p style="font-size: 0.9rem; color: var(--text-muted); line-height: 1.7; margin-bottom: 16px;">Balık halleri ve toptan gıda satış merkezleri için açık artırma, fiyatlandırma, satış kaydı ve muhasebe entegrasyonu sunan sektöre özel otomasyon sistemi.</p>
+            <div class="comm-detail__features">
+              <div class="comm-detail__feature">Açık artırma ve fiyat yönetimi</div>
+              <div class="comm-detail__feature">Alıcı / satıcı üyelik sistemi</div>
+              <div class="comm-detail__feature">Günlük satış ve hal dökümü</div>
+              <div class="comm-detail__feature">Muhasebe raporlama</div>
+            </div>
+            <div style="margin-top: 20px;"><a href="iletisim.html" class="btn btn-ghost" style="padding: 9px 22px; font-size: 0.85rem;">Demo Talep Et</a></div>
+          </div>
+        </div>
+
+        <div class="comm-detail animate-up" id="klinik">
+          <div class="comm-detail__icon-wrap" aria-hidden="true">🏥</div>
+          <div>
+            <h3 style="font-size: 1.15rem; font-weight: 700; color: var(--navy-dark); margin-bottom: 8px;">Klinik Asistan</h3>
+            <p style="font-size: 0.9rem; color: var(--text-muted); line-height: 1.7; margin-bottom: 16px;">Özel klinikler ve poliklinikler için hasta randevu yönetimi, muayene takibi, muhasebe ve sigorta entegrasyonu sunan kapsamlı klinik yönetim sistemi.</p>
+            <div class="comm-detail__features">
+              <div class="comm-detail__feature">Online ve telefon randevu yönetimi</div>
+              <div class="comm-detail__feature">Hasta muayene ve teşhis kaydı</div>
+              <div class="comm-detail__feature">Özel sigorta ve SGK entegrasyonu</div>
+              <div class="comm-detail__feature">Gelir / gider raporlama</div>
+            </div>
+            <div style="margin-top: 20px;"><a href="iletisim.html" class="btn btn-ghost" style="padding: 9px 22px; font-size: 0.85rem;">Demo Talep Et</a></div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="contact-cta">
+      <div class="contact-cta__bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="contact-cta__inner">
+          <div>
+            <h2 class="contact-cta__title">İşletmeniz İçin Doğru Çözümü Birlikte Bulalım</h2>
+            <p class="contact-cta__text">Sektörünüze özel demo talebi oluşturun, uzmanlarımız size ulaşsın.</p>
+          </div>
+          <div class="contact-cta__actions">
+            <a href="iletisim.html" class="btn btn-primary">Demo Talep Et</a>
+            <a href="tel:+903624372820" class="btn btn-outline">Hemen Ara</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <div class="footer__logo"><div class="footer__logo-icon" aria-hidden="true">TS</div><span class="footer__logo-name">Turcasoft Yazılım</span></div>
+          <p class="footer__brand-desc">Kamu, sağlık ve ticari işletmeler için %100 yerli yazılım çözümleri.</p>
+          <div class="footer__contact-items">
+            <div class="footer__contact-item"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg><span>OMÜ Teknopark, Aksu Mah. Yurt Sok. No:165/1 Atakum, Samsun</span></div>
+            <div class="footer__contact-item"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.68A2 2 0 012 .91h3a2 2 0 012 1.72c.12.96.36 1.9.71 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.9.35 1.85.59 2.81.71A2 2 0 0122 16.92z"/></svg><a href="tel:+903624372820">+90 362 437 28 20</a></div>
+          </div>
+        </div>
+        <div class="footer__col"><h3 class="footer__col-title">Kurumsal</h3><ul><li><a href="hakkimizda.html">Hakkımızda</a></li><li><a href="belgeler.html">Belgeler</a></li><li><a href="haberler.html">Haberler</a></li><li><a href="iletisim.html">İletişim</a></li></ul></div>
+        <div class="footer__col"><h3 class="footer__col-title">Çözümler</h3><ul><li><a href="kurumsal-cozumler.html">Kurumsal</a></li><li><a href="ticari-cozumler.html">Ticari</a></li><li><a href="erp-cozumler.html">ERP &amp; Özel</a></li></ul></div>
+        <div class="footer__col"><h3 class="footer__col-title">İletişim</h3><ul><li><a href="iletisim.html">Demo Talep Et</a></li><li><a href="tel:+903624372820">Bizi Arayın</a></li></ul></div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span id="current-year">2025</span> Turcasoft Yazılım Sanayi ve Ticaret Ltd. Şti.</span>
+        <div class="footer__bottom-links"><a href="#">Gizlilik Politikası</a><a href="#">KVKK</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

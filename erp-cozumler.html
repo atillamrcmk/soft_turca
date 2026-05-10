@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ERP ve Özel Çözümler | Turcasoft Yazılım</title>
+  <meta name="description" content="Turcasoft ERP ve özel yazılım çözümleri. İşletmenize özel sıfırdan yazılım geliştirme, sistem entegrasyonu ve proje yönetimi hizmetleri." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .animate-up { opacity: 0; transform: translateY(28px); transition: opacity 0.55s ease, transform 0.55s ease; }
+    .animate-up.visible { opacity: 1; transform: translateY(0); }
+    .process-steps { display: flex; flex-direction: column; gap: 0; position: relative; }
+    .process-steps::before {
+      content: '';
+      position: absolute;
+      left: 21px; top: 21px; bottom: 21px;
+      width: 2px;
+      background: linear-gradient(to bottom, var(--blue-accent), var(--teal));
+    }
+    .process-step {
+      display: flex;
+      gap: 24px;
+      align-items: flex-start;
+      padding: 24px 0;
+      position: relative;
+    }
+    .process-step__num {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--blue-accent), var(--teal));
+      color: var(--white);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.9rem;
+      font-weight: 800;
+      flex-shrink: 0;
+      position: relative;
+      z-index: 2;
+    }
+    .process-step__title { font-size: 1rem; font-weight: 700; color: var(--navy-dark); margin-bottom: 6px; }
+    .process-step__text { font-size: 0.875rem; color: var(--text-muted); line-height: 1.65; }
+  </style>
+</head>
+<body>
+
+  <header class="navbar" role="banner">
+    <div class="container">
+      <div class="navbar__inner">
+        <a href="index.html" class="navbar__logo" aria-label="Turcasoft Ana Sayfa">
+          <div class="navbar__logo-icon" aria-hidden="true">TS</div>
+          <div class="navbar__logo-text"><span class="navbar__logo-name">Turcasoft</span><span class="navbar__logo-sub">Yazılım Sanayi</span></div>
+        </a>
+        <nav class="navbar__nav" role="navigation" aria-label="Ana Menü">
+          <div class="nav-item"><a href="index.html" class="nav-link">Ana Sayfa</a></div>
+          <div class="nav-item"><a href="hakkimizda.html" class="nav-link">Hakkımızda</a></div>
+          <div class="nav-item"><a href="kurumsal-cozumler.html" class="nav-link">Kurumsal Çözümler</a></div>
+          <div class="nav-item"><a href="ticari-cozumler.html" class="nav-link">Ticari Çözümler</a></div>
+          <div class="nav-item"><a href="erp-cozumler.html" class="nav-link active" aria-current="page">ERP &amp; Özel</a></div>
+          <div class="nav-item"><a href="belgeler.html" class="nav-link">Belgeler</a></div>
+          <div class="nav-item"><a href="haberler.html" class="nav-link">Haberler</a></div>
+          <div class="nav-item"><a href="iletisim.html" class="nav-link">İletişim</a></div>
+        </nav>
+        <div class="navbar__actions">
+          <a href="tel:+903624372820" class="navbar__phone">0362 437 28 20</a>
+          <a href="iletisim.html" class="btn btn-primary btn-nav">Demo Talep Et</a>
+        </div>
+        <button class="navbar__hamburger" aria-label="Menüyü aç"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-nav" aria-label="Mobil Menü" aria-hidden="true">
+    <a href="index.html">Ana Sayfa</a>
+    <a href="hakkimizda.html">Hakkımızda</a>
+    <a href="kurumsal-cozumler.html">Kurumsal Çözümler</a>
+    <a href="ticari-cozumler.html">Ticari Çözümler</a>
+    <a href="erp-cozumler.html">ERP &amp; Özel Çözümler</a>
+    <a href="belgeler.html">Belgeler &amp; Sertifikalar</a>
+    <a href="haberler.html">Haberler</a>
+    <a href="iletisim.html">İletişim</a>
+  </nav>
+
+  <main id="main-content">
+
+    <section class="page-hero">
+      <div class="container">
+        <span class="section-label page-hero__label">Özel Geliştirme</span>
+        <h1 class="page-hero__title">ERP &amp; Özel Çözümler</h1>
+        <p class="page-hero__text">İşletmenizin benzersiz ihtiyaçlarına özel, sıfırdan geliştirilen ERP sistemleri ve kurumsal yazılım çözümleri.</p>
+      </div>
+    </section>
+
+    <!-- ERP Tanıtım -->
+    <section style="background: var(--white); padding: 88px 0;">
+      <div class="container">
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; margin-bottom: 88px;">
+          <div>
+            <span class="section-label">Kurumsal Kaynak Planlaması</span>
+            <h2 class="section-title">Size Özel ERP Çözümleri</h2>
+            <p style="color: var(--text-muted); line-height: 1.8; margin-bottom: 20px; font-size: 0.95rem;">
+              Her işletmenin iş süreçleri, terminolojisi ve ihtiyaçları birbirinden farklıdır. Hazır ERP çözümleri bu farkları çoğunlukla karşılayamaz ya da iş süreçlerinizin değiştirilmesini zorunlu kılar.
+            </p>
+            <p style="color: var(--text-muted); line-height: 1.8; margin-bottom: 20px; font-size: 0.95rem;">
+              Turcasoft olarak, iş süreçlerinizi bizim yazılımınıza değil, yazılımı <strong>sizin iş süreçlerinize</strong> uyarlıyoruz. Sektör deneyimimiz ve teknik uzmanlığımızla işletmenizin tüm birimlerini birleştiren entegre sistemler geliştiriyoruz.
+            </p>
+            <div style="display: flex; flex-direction: column; gap: 10px; margin-top: 28px;">
+              <div style="display: flex; align-items: center; gap: 10px; font-size: 0.9rem; color: var(--text-muted);">
+                <span style="width: 8px; height: 8px; background: var(--teal); border-radius: 50%; flex-shrink: 0;"></span>
+                Satın alma, stok, üretim, satış entegrasyonu
+              </div>
+              <div style="display: flex; align-items: center; gap: 10px; font-size: 0.9rem; color: var(--text-muted);">
+                <span style="width: 8px; height: 8px; background: var(--teal); border-radius: 50%; flex-shrink: 0;"></span>
+                İnsan kaynakları ve bordro modülleri
+              </div>
+              <div style="display: flex; align-items: center; gap: 10px; font-size: 0.9rem; color: var(--text-muted);">
+                <span style="width: 8px; height: 8px; background: var(--teal); border-radius: 50%; flex-shrink: 0;"></span>
+                Muhasebe ve finansal raporlama
+              </div>
+              <div style="display: flex; align-items: center; gap: 10px; font-size: 0.9rem; color: var(--text-muted);">
+                <span style="width: 8px; height: 8px; background: var(--teal); border-radius: 50%; flex-shrink: 0;"></span>
+                Yönetici kontrol panelleri ve analitik
+              </div>
+              <div style="display: flex; align-items: center; gap: 10px; font-size: 0.9rem; color: var(--text-muted);">
+                <span style="width: 8px; height: 8px; background: var(--teal); border-radius: 50%; flex-shrink: 0;"></span>
+                Mevcut sistemlerle entegrasyon (API)
+              </div>
+            </div>
+            <div style="margin-top: 32px; display: flex; gap: 14px;">
+              <a href="iletisim.html" class="btn btn-primary">Proje Görüşmesi Talep Et</a>
+            </div>
+          </div>
+          <div style="background: linear-gradient(135deg, var(--navy), var(--navy-mid)); border-radius: var(--radius-xl); padding: 48px; display: flex; align-items: center; justify-content: center; font-size: 5rem; aspect-ratio: 1;">🔄</div>
+        </div>
+
+        <!-- Hizmetler -->
+        <div class="section-header">
+          <span class="section-label">Hizmetlerimiz</span>
+          <h2 class="section-title">Ne Sunuyoruz?</h2>
+        </div>
+        <div class="solutions__grid">
+          <article class="solution-card animate-up">
+            <div class="solution-card__icon icon-blue" aria-hidden="true">💻</div>
+            <h3 class="solution-card__title">Özel Yazılım Geliştirme</h3>
+            <p class="solution-card__desc">İhtiyacınıza özel, sıfırdan yazılım geliştirme hizmeti. Web, masaüstü ve mobil platform desteği ile modern teknolojilerle inşa ediyoruz.</p>
+          </article>
+          <article class="solution-card animate-up">
+            <div class="solution-card__icon icon-teal" aria-hidden="true">🔗</div>
+            <h3 class="solution-card__title">Sistem Entegrasyonu</h3>
+            <p class="solution-card__desc">Mevcut yazılım altyapınızı birbirine bağlayan entegrasyon projeleri. ERP, muhasebe, CRM ve diğer sistemler arası veri akışı.</p>
+          </article>
+          <article class="solution-card animate-up">
+            <div class="solution-card__icon icon-purple" aria-hidden="true">📊</div>
+            <h3 class="solution-card__title">Raporlama &amp; Analitik</h3>
+            <p class="solution-card__desc">Kurumsal verilerinizi anlamlı içgörülere dönüştüren gelişmiş raporlama modülleri ve yönetici kontrol panelleri.</p>
+          </article>
+          <article class="solution-card animate-up">
+            <div class="solution-card__icon icon-navy" aria-hidden="true">🛠️</div>
+            <h3 class="solution-card__title">Teknik Danışmanlık</h3>
+            <p class="solution-card__desc">Yazılım mimarisi, teknoloji seçimi ve dijital dönüşüm süreçlerinde deneyimli ekibimizden stratejik danışmanlık hizmeti.</p>
+          </article>
+          <article class="solution-card animate-up">
+            <div class="solution-card__icon icon-green" aria-hidden="true">🔄</div>
+            <h3 class="solution-card__title">Modernizasyon</h3>
+            <p class="solution-card__desc">Eski ve legacy sistemlerin modern teknolojilere taşınması. Veri migrasyon ve arayüz yenileme projeleri.</p>
+          </article>
+          <article class="solution-card animate-up">
+            <div class="solution-card__icon icon-orange" aria-hidden="true">🎓</div>
+            <h3 class="solution-card__title">Eğitim &amp; Dokümantasyon</h3>
+            <p class="solution-card__desc">Kurumunuz personeli için kullanıcı eğitimleri, teknik dokümantasyon ve kullanım kılavuzu hazırlama hizmetleri.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Proje Süreci -->
+    <section style="background: var(--gray-50); padding: 88px 0;">
+      <div class="container">
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start;">
+          <div>
+            <span class="section-label">Metodoloji</span>
+            <h2 class="section-title">Proje Geliştirme Sürecimiz</h2>
+            <p class="section-subtitle">Projenizi fikir aşamasından canlıya geçişine kadar şeffaf ve sistematik bir süreç ile yönetiyoruz.</p>
+          </div>
+          <div class="process-steps">
+            <div class="process-step animate-up">
+              <div class="process-step__num">1</div>
+              <div>
+                <div class="process-step__title">İhtiyaç Analizi &amp; Keşif</div>
+                <div class="process-step__text">Mevcut süreçlerinizi ve ihtiyaçlarınızı detaylı olarak analiz eder, projenin kapsamını netleştiririz.</div>
+              </div>
+            </div>
+            <div class="process-step animate-up">
+              <div class="process-step__num">2</div>
+              <div>
+                <div class="process-step__title">Teklife &amp; Proje Planı</div>
+                <div class="process-step__text">Detaylı teklif ve proje zaman çizelgesi hazırlar, onayınız ile süreci başlatırız.</div>
+              </div>
+            </div>
+            <div class="process-step animate-up">
+              <div class="process-step__num">3</div>
+              <div>
+                <div class="process-step__title">Tasarım &amp; Prototip</div>
+                <div class="process-step__text">Arayüz tasarımları ve işlevsel prototipler oluşturur, geri bildirimlerinizle şekillendiririz.</div>
+              </div>
+            </div>
+            <div class="process-step animate-up">
+              <div class="process-step__num">4</div>
+              <div>
+                <div class="process-step__title">Geliştirme &amp; Test</div>
+                <div class="process-step__text">Çevik metodoloji ile sprint bazlı geliştirme yapar, her aşamayı kapsamlı test süreçleriyle doğrularız.</div>
+              </div>
+            </div>
+            <div class="process-step animate-up">
+              <div class="process-step__num">5</div>
+              <div>
+                <div class="process-step__title">Canlıya Geçiş &amp; Eğitim</div>
+                <div class="process-step__text">Sistemin canlıya alınması, personel eğitimi ve geçiş sürecinde kesintisiz destek sağlarız.</div>
+              </div>
+            </div>
+            <div class="process-step animate-up">
+              <div class="process-step__num">6</div>
+              <div>
+                <div class="process-step__title">Uzun Vadeli Destek</div>
+                <div class="process-step__text">Canlıya geçişin ardından bakım, güncelleme ve teknik destek hizmetleri sunmaya devam ederiz.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact-cta">
+      <div class="contact-cta__bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="contact-cta__inner">
+          <div>
+            <h2 class="contact-cta__title">Projenizi Konuşalım</h2>
+            <p class="contact-cta__text">Özel yazılım ihtiyaçlarınız için ücretsiz ön görüşme talep edin. Ekibimiz size en uygun çözümü önersin.</p>
+          </div>
+          <div class="contact-cta__actions">
+            <a href="iletisim.html" class="btn btn-primary">Görüşme Talep Et</a>
+            <a href="tel:+903624372820" class="btn btn-outline">Hemen Ara</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <div class="footer__logo"><div class="footer__logo-icon" aria-hidden="true">TS</div><span class="footer__logo-name">Turcasoft Yazılım</span></div>
+          <p class="footer__brand-desc">Kamu, sağlık ve ticari işletmeler için %100 yerli yazılım çözümleri.</p>
+          <div class="footer__contact-items">
+            <div class="footer__contact-item"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg><span>OMÜ Teknopark, Aksu Mah. Yurt Sok. No:165/1 Atakum, Samsun</span></div>
+            <div class="footer__contact-item"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.68A2 2 0 012 .91h3a2 2 0 012 1.72c.12.96.36 1.9.71 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.9.35 1.85.59 2.81.71A2 2 0 0122 16.92z"/></svg><a href="tel:+903624372820">+90 362 437 28 20</a></div>
+          </div>
+        </div>
+        <div class="footer__col"><h3 class="footer__col-title">Kurumsal</h3><ul><li><a href="hakkimizda.html">Hakkımızda</a></li><li><a href="belgeler.html">Belgeler</a></li><li><a href="haberler.html">Haberler</a></li><li><a href="iletisim.html">İletişim</a></li></ul></div>
+        <div class="footer__col"><h3 class="footer__col-title">Çözümler</h3><ul><li><a href="kurumsal-cozumler.html">Kurumsal</a></li><li><a href="ticari-cozumler.html">Ticari</a></li><li><a href="erp-cozumler.html">ERP &amp; Özel</a></li></ul></div>
+        <div class="footer__col"><h3 class="footer__col-title">İletişim</h3><ul><li><a href="iletisim.html">Demo Talep Et</a></li><li><a href="tel:+903624372820">Bizi Arayın</a></li></ul></div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span id="current-year">2025</span> Turcasoft Yazılım Sanayi ve Ticaret Ltd. Şti.</span>
+        <div class="footer__bottom-links"><a href="#">Gizlilik Politikası</a><a href="#">KVKK</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

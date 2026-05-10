@@ -1,0 +1,908 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Turcasoft Yazılım | Kamu, Sağlık ve Ticari Yazılım Çözümleri</title>
+  <meta name="description" content="Turcasoft Yazılım; 2006'dan bu yana kamu kurumları, sağlık sektörü ve ticari işletmeler için %100 yerli, güvenilir yazılım çözümleri sunmaktadır. Samsun Teknopark." />
+  <meta name="keywords" content="hastane otomasyon yazılımı, kamu yazılımı, diş bilgi yönetim sistemi, ERP yazılımı, samsun yazılım firması, turcasoft" />
+  <meta property="og:title" content="Turcasoft Yazılım | Yerli Yazılım Çözümleri" />
+  <meta property="og:description" content="Kamu, sağlık ve ticari işletmeler için yerli yazılım çözümleri. 2006'dan bu yana güvenilir teknoloji ortağınız." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.turcasoft.com/" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+
+  <style>
+    /* Animate-up genel stili */
+    .animate-up {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.55s ease, transform 0.55s ease;
+    }
+    .animate-up.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .animate-up:nth-child(2) { transition-delay: 0.08s; }
+    .animate-up:nth-child(3) { transition-delay: 0.16s; }
+    .animate-up:nth-child(4) { transition-delay: 0.24s; }
+    .animate-up:nth-child(5) { transition-delay: 0.32s; }
+    .animate-up:nth-child(6) { transition-delay: 0.40s; }
+  </style>
+</head>
+<body>
+
+  <!-- ===================================================
+       NAVBAR
+       =================================================== -->
+  <header class="navbar" role="banner">
+    <div class="container">
+      <div class="navbar__inner">
+
+        <!-- Logo -->
+        <a href="index.html" class="navbar__logo" aria-label="Turcasoft Ana Sayfa">
+          <div class="navbar__logo-icon" aria-hidden="true">TS</div>
+          <div class="navbar__logo-text">
+            <span class="navbar__logo-name">Turcasoft</span>
+            <span class="navbar__logo-sub">Yazılım Sanayi</span>
+          </div>
+        </a>
+
+        <!-- Masaüstü Nav -->
+        <nav class="navbar__nav" role="navigation" aria-label="Ana Menü">
+
+          <div class="nav-item">
+            <a href="index.html" class="nav-link" data-page="/" aria-current="page">Ana Sayfa</a>
+          </div>
+
+          <div class="nav-item">
+            <a href="hakkimizda.html" class="nav-link" data-page="hakkimizda">Hakkımızda</a>
+          </div>
+
+          <div class="nav-item">
+            <a href="kurumsal-cozumler.html" class="nav-link" data-page="kurumsal">
+              Kurumsal Çözümler
+              <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                <path d="M2 4L6 8L10 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </a>
+            <div class="dropdown" role="menu">
+              <a href="kurumsal-cozumler.html#dis-bilgi" role="menuitem">
+                <span class="dd-icon">🦷</span> Diş Bilgi Yönetim Sistemi
+              </a>
+              <a href="kurumsal-cozumler.html#kalite" role="menuitem">
+                <span class="dd-icon">✅</span> Kalite Yönetim Sistemi
+              </a>
+              <a href="kurumsal-cozumler.html#gorev" role="menuitem">
+                <span class="dd-icon">📋</span> Görev Yönetim Sistemi
+              </a>
+              <a href="kurumsal-cozumler.html#arsiv" role="menuitem">
+                <span class="dd-icon">🗂️</span> Arşiv Yönetim Sistemi
+              </a>
+              <a href="kurumsal-cozumler.html#dokuman" role="menuitem">
+                <span class="dd-icon">📄</span> Döküman Yönetim Sistemi
+              </a>
+            </div>
+          </div>
+
+          <div class="nav-item">
+            <a href="ticari-cozumler.html" class="nav-link" data-page="ticari">
+              Ticari Çözümler
+              <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true">
+                <path d="M2 4L6 8L10 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+              </svg>
+            </a>
+            <div class="dropdown" role="menu">
+              <a href="ticari-cozumler.html#nokta" role="menuitem">
+                <span class="dd-icon">🏪</span> Nokta Perakende Satış
+              </a>
+              <a href="ticari-cozumler.html#yapi" role="menuitem">
+                <span class="dd-icon">🏗️</span> Yapı Denetim Otomasyonu
+              </a>
+              <a href="ticari-cozumler.html#fastfood" role="menuitem">
+                <span class="dd-icon">🍔</span> Fast Food / Lokanta Sistemi
+              </a>
+              <a href="ticari-cozumler.html#klinik" role="menuitem">
+                <span class="dd-icon">🏥</span> Klinik Asistan
+              </a>
+            </div>
+          </div>
+
+          <div class="nav-item">
+            <a href="erp-cozumler.html" class="nav-link" data-page="erp">ERP &amp; Özel</a>
+          </div>
+
+          <div class="nav-item">
+            <a href="belgeler.html" class="nav-link" data-page="belgeler">Belgeler</a>
+          </div>
+
+          <div class="nav-item">
+            <a href="haberler.html" class="nav-link" data-page="haberler">Haberler</a>
+          </div>
+
+          <div class="nav-item">
+            <a href="iletisim.html" class="nav-link" data-page="iletisim">İletişim</a>
+          </div>
+
+        </nav>
+
+        <!-- Sağ Aksiyon -->
+        <div class="navbar__actions">
+          <a href="tel:+903624372820" class="navbar__phone" aria-label="Bizi arayın">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.68A2 2 0 012 .91h3a2 2 0 012 1.72c.12.96.36 1.9.71 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.9.35 1.85.59 2.81.71A2 2 0 0122 16.92z"/>
+            </svg>
+            0362 437 28 20
+          </a>
+          <a href="iletisim.html" class="btn btn-primary btn-nav">Demo Talep Et</a>
+        </div>
+
+        <!-- Hamburger -->
+        <button class="navbar__hamburger" aria-label="Menüyü aç" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobil Menü -->
+  <nav class="mobile-nav" aria-label="Mobil Menü" aria-hidden="true">
+    <a href="index.html">Ana Sayfa</a>
+    <a href="hakkimizda.html">Hakkımızda</a>
+    <a href="kurumsal-cozumler.html">Kurumsal Çözümler</a>
+    <a href="ticari-cozumler.html">Ticari Çözümler</a>
+    <a href="erp-cozumler.html">ERP &amp; Özel Çözümler</a>
+    <a href="belgeler.html">Belgeler &amp; Sertifikalar</a>
+    <a href="haberler.html">Haberler</a>
+    <a href="iletisim.html">İletişim</a>
+    <a href="iletisim.html" style="margin-top:16px; color:#06B6D4;">🎯 Demo Talep Et</a>
+  </nav>
+
+  <main id="main-content">
+
+    <!-- ===================================================
+         1. HERO
+         =================================================== -->
+    <section class="hero" aria-label="Ana Başlık Alanı">
+      <div class="hero__bg-pattern" aria-hidden="true"></div>
+      <div class="hero__grid-overlay" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="hero__inner">
+
+          <!-- Sol: İçerik -->
+          <div class="hero__content">
+            <div class="hero__badge" aria-label="Sektör bilgisi">2006'dan Bu Yana Yerli Teknoloji</div>
+
+            <h1 class="hero__title">
+              Kamu, Sağlık ve Ticari<br/>
+              İşletmeler için<br/>
+              <span>Yerli Yazılım Çözümleri</span>
+            </h1>
+
+            <p class="hero__subtitle">
+              Turcasoft Yazılım; hastanelerden kamu kurumlarına, perakendeden restorana kadar her sektör için özelleştirilebilir, güvenilir ve ölçeklenebilir yazılım sistemleri sunar.
+            </p>
+
+            <div class="hero__cta">
+              <a href="#solutions" class="btn btn-primary">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/>
+                  <rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/>
+                </svg>
+                Çözümleri İncele
+              </a>
+              <a href="iletisim.html" class="btn btn-outline">
+                Demo Talep Et
+              </a>
+              <a href="iletisim.html" class="btn btn-teal">
+                İletişime Geç
+              </a>
+            </div>
+
+            <div class="hero__stats" role="list" aria-label="Firma istatistikleri">
+              <div class="stat-item" role="listitem">
+                <span class="stat-number" data-target="19" data-suffix="+">19+</span>
+                <span class="stat-label">Yıllık Deneyim</span>
+              </div>
+              <div class="stat-item" role="listitem">
+                <span class="stat-number" data-target="500" data-suffix="+">500+</span>
+                <span class="stat-label">Aktif Kurulum</span>
+              </div>
+              <div class="stat-item" role="listitem">
+                <span class="stat-number" data-target="15" data-suffix="+">15+</span>
+                <span class="stat-label">Yazılım Ürünü</span>
+              </div>
+              <div class="stat-item" role="listitem">
+                <span class="stat-number" data-target="100" data-suffix="%">100%</span>
+                <span class="stat-label">Yerli Sermaye</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Sağ: Görsel Kart -->
+          <div class="hero__visual" aria-hidden="true">
+            <div class="hero__card-stack">
+              <div class="hero__float-card top-right">
+                <div class="hero__float-card-icon green">✓</div>
+                <div>
+                  <div class="hero__float-card-label">OMÜ Teknopark</div>
+                  <div class="hero__float-card-sub">Samsun TGB</div>
+                </div>
+              </div>
+
+              <div class="hero__card">
+                <div class="hero__card-header">
+                  <div class="hero__card-icon blue">🏥</div>
+                  <div>
+                    <div class="hero__card-title">Yazılım Portföyü</div>
+                    <div class="hero__card-desc">Aktif ürünler</div>
+                  </div>
+                </div>
+                <div class="hero__card-items">
+                  <div class="hero__card-item">
+                    <div class="hero__card-item-dot green"></div>
+                    <span class="hero__card-item-name">Diş Bilgi Yönetim Sistemi</span>
+                    <span class="hero__card-item-badge badge-green">Sağlık</span>
+                  </div>
+                  <div class="hero__card-item">
+                    <div class="hero__card-item-dot blue"></div>
+                    <span class="hero__card-item-name">Kalite Yönetim Sistemi</span>
+                    <span class="hero__card-item-badge badge-blue">Kurumsal</span>
+                  </div>
+                  <div class="hero__card-item">
+                    <div class="hero__card-item-dot teal"></div>
+                    <span class="hero__card-item-name">Nokta Perakende Satış</span>
+                    <span class="hero__card-item-badge badge-teal">Ticari</span>
+                  </div>
+                  <div class="hero__card-item">
+                    <div class="hero__card-item-dot yellow"></div>
+                    <span class="hero__card-item-name">Yapı Denetim Otomasyonu</span>
+                    <span class="hero__card-item-badge badge-yellow">Kamu</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="hero__float-card bottom-left">
+                <div class="hero__float-card-icon orange">🇹🇷</div>
+                <div>
+                  <div class="hero__float-card-label">%100 Yerli Yazılım</div>
+                  <div class="hero__float-card-sub">Milli Teknoloji</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================
+         2. GÜVEN / DENEYİM ALANI
+         =================================================== -->
+    <section class="trust" aria-labelledby="trust-heading">
+      <div class="container">
+        <div class="trust__inner">
+
+          <div class="trust__content">
+            <span class="section-label">Deneyim &amp; Güven</span>
+            <h2 class="section-title" id="trust-heading">
+              2006'dan Bu Yana<br/>Yerli Yazılım
+            </h2>
+            <p class="section-subtitle">
+              Yazılım sektöründe 15 yıllık bireysel deneyimi ve başarıyı referans alarak kurulan Turcasoft, %100 yerli sermaye ile Samsun'da bölgenin öncü teknoloji firması olarak faaliyet göstermektedir.
+            </p>
+
+            <div class="trust__pillars" role="list">
+              <div class="trust__pillar" role="listitem">
+                <div class="trust__pillar-icon" aria-hidden="true">🔒</div>
+                <div>
+                  <div class="trust__pillar-title">Güvenilir Teknoloji Ortağı</div>
+                  <div class="trust__pillar-text">Müşterilerimiz için başarıya doğru omuz omuza gidebileceğiniz, güvenilir bir çözüm ortağıyız.</div>
+                </div>
+              </div>
+              <div class="trust__pillar" role="listitem">
+                <div class="trust__pillar-icon" aria-hidden="true">⚙️</div>
+                <div>
+                  <div class="trust__pillar-title">Müşteri Odaklı Özel Çözümler</div>
+                  <div class="trust__pillar-text">A'dan Z'ye proje anlayışı ile sistem entegrasyonu, yazılım üretimi ve danışmanlık hizmetleri sunuyoruz.</div>
+                </div>
+              </div>
+              <div class="trust__pillar" role="listitem">
+                <div class="trust__pillar-icon" aria-hidden="true">🎓</div>
+                <div>
+                  <div class="trust__pillar-title">OMÜ Teknopark'ta Ar-Ge</div>
+                  <div class="trust__pillar-text">Samsun Teknoloji Geliştirme Bölgesi bünyesinde sürdürülebilir ar-ge faaliyetleri yürütüyoruz.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="trust__numbers" role="list" aria-label="İstatistikler">
+            <div class="trust__num-card animate-up" role="listitem">
+              <div class="trust__num-value" data-target="19" data-suffix="+">19+</div>
+              <div class="trust__num-label">Yıllık Sektör Deneyimi</div>
+            </div>
+            <div class="trust__num-card animate-up" role="listitem">
+              <div class="trust__num-value" data-target="15" data-suffix="+">15+</div>
+              <div class="trust__num-label">Özgün Yazılım Ürünü</div>
+            </div>
+            <div class="trust__num-card animate-up" role="listitem">
+              <div class="trust__num-value" data-target="3">3</div>
+              <div class="trust__num-label">Ana Sektör: Sağlık, Kamu, Ticari</div>
+            </div>
+            <div class="trust__num-card animate-up" role="listitem">
+              <div class="trust__num-value" data-target="100" data-suffix="%">100%</div>
+              <div class="trust__num-label">Yerli &amp; Milli Sermaye</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================
+         3. ÖNE ÇIKAN ÇÖZÜMLER
+         =================================================== -->
+    <section class="solutions" id="solutions" aria-labelledby="solutions-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Yazılım Çözümleri</span>
+          <h2 class="section-title" id="solutions-heading">Öne Çıkan Çözümlerimiz</h2>
+          <p class="section-subtitle">
+            Kamu kurumlarından özel sektöre, sağlık tesislerinden ticari işletmelere kadar geniş bir yelpazede ihtiyaca özel yazılım geliştiriyoruz.
+          </p>
+        </div>
+
+        <div class="solutions__grid">
+          <article class="solution-card animate-up">
+            <div class="solution-card__icon icon-blue" aria-hidden="true">🦷</div>
+            <h3 class="solution-card__title">Sağlık Bilgi Sistemleri</h3>
+            <p class="solution-card__desc">
+              Özel ve kamu hastane otomasyonları, döner sermaye yazılımları, diş bilgi yönetim sistemi ve klinik asistan uygulamaları ile sağlık sektörünü dijitalleştiriyoruz.
+            </p>
+            <a href="kurumsal-cozumler.html" class="solution-card__link">
+              Detaylı İncele
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </a>
+          </article>
+
+          <article class="solution-card animate-up">
+            <div class="solution-card__icon icon-navy" aria-hidden="true">🏛️</div>
+            <h3 class="solution-card__title">Kurumsal Yönetim</h3>
+            <p class="solution-card__desc">
+              Kalite, görev, arşiv ve döküman yönetim sistemleri ile kamu ve özel kurumların süreçlerini dijital ortama taşıyarak verimliliği artırıyoruz.
+            </p>
+            <a href="kurumsal-cozumler.html" class="solution-card__link">
+              Detaylı İncele
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </a>
+          </article>
+
+          <article class="solution-card animate-up">
+            <div class="solution-card__icon icon-teal" aria-hidden="true">🏪</div>
+            <h3 class="solution-card__title">Ticari Otomasyon</h3>
+            <p class="solution-card__desc">
+              Perakende satış, restoran, fast-food, balık hali ve yapı denetim otomasyonları ile ticari işletmelerin tüm süreçlerini tek platformda yönetiyoruz.
+            </p>
+            <a href="ticari-cozumler.html" class="solution-card__link">
+              Detaylı İncele
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </a>
+          </article>
+
+          <article class="solution-card animate-up">
+            <div class="solution-card__icon icon-purple" aria-hidden="true">🔄</div>
+            <h3 class="solution-card__title">ERP &amp; Entegrasyon</h3>
+            <p class="solution-card__desc">
+              İşletmenizin tüm birimlerini birbirine bağlayan özel ERP çözümleri ve sistem entegrasyon projeleri ile operasyonel verimliliğinizi maksimize ediyoruz.
+            </p>
+            <a href="erp-cozumler.html" class="solution-card__link">
+              Detaylı İncele
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </a>
+          </article>
+
+          <article class="solution-card animate-up">
+            <div class="solution-card__icon icon-green" aria-hidden="true">🛡️</div>
+            <h3 class="solution-card__title">SQL Yedekleme &amp; Güvenlik</h3>
+            <p class="solution-card__desc">
+              Kritik kurumsal verilerinizi otomatik yedekleyen SQL Yedekleyici çözümümüz ile veri kaybına karşı güvence altına alıyoruz. 7/24 izleme ve raporlama.
+            </p>
+            <a href="kurumsal-cozumler.html#sql" class="solution-card__link">
+              Detaylı İncele
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </a>
+          </article>
+
+          <article class="solution-card animate-up">
+            <div class="solution-card__icon icon-orange" aria-hidden="true">🔧</div>
+            <h3 class="solution-card__title">Danışmanlık &amp; Destek</h3>
+            <p class="solution-card__desc">
+              Lisanslama, kurulum, proje yönetimi ve teknik destek hizmetleriyle yatırımınızın tüm yaşam döngüsünde yanınızdayız. Uzaktan ve yerinde destek imkânı.
+            </p>
+            <a href="iletisim.html" class="solution-card__link">
+              Destek Al
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+              </svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================
+         4. KURUMSAL ÇÖZÜMLER
+         =================================================== -->
+    <section class="corporate" aria-labelledby="corporate-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Kurumsal Yazılımlar</span>
+          <h2 class="section-title" id="corporate-heading">Kurumsal Çözümler</h2>
+          <p class="section-subtitle">
+            Kamu kurumları, sağlık tesisleri ve büyük ölçekli özel işletmelere yönelik kapsamlı yönetim yazılımları.
+          </p>
+        </div>
+
+        <div class="products-grid">
+          <article class="product-card animate-up">
+            <div class="product-card__icon" aria-hidden="true">🦷</div>
+            <h3 class="product-card__name">Diş Bilgi Yönetim Sistemi</h3>
+            <p class="product-card__desc">Diş klinikleri ve hastane diş servislerine özel kapsamlı hasta ve süreç yönetimi.</p>
+            <span class="product-card__tag tag-blue">Sağlık</span>
+          </article>
+
+          <article class="product-card animate-up">
+            <div class="product-card__icon" aria-hidden="true">✅</div>
+            <h3 class="product-card__name">Kalite Yönetim Sistemi</h3>
+            <p class="product-card__desc">ISO standartlarına uyumlu kurumsal kalite süreçleri ve dokümantasyon yönetimi.</p>
+            <span class="product-card__tag tag-navy">Kurumsal</span>
+          </article>
+
+          <article class="product-card animate-up">
+            <div class="product-card__icon" aria-hidden="true">📋</div>
+            <h3 class="product-card__name">Görev Yönetim Sistemi</h3>
+            <p class="product-card__desc">Kurumsal görev atama, takip ve raporlama platformu ile iş süreçlerini kontrol altına alın.</p>
+            <span class="product-card__tag tag-navy">Kurumsal</span>
+          </article>
+
+          <article class="product-card animate-up">
+            <div class="product-card__icon" aria-hidden="true">🗂️</div>
+            <h3 class="product-card__name">Arşiv Yönetim Sistemi</h3>
+            <p class="product-card__desc">Fiziksel ve dijital arşivlerinizi düzenli, erişilebilir ve güvenli bir şekilde yönetin.</p>
+            <span class="product-card__tag tag-navy">Kurumsal</span>
+          </article>
+
+          <article class="product-card animate-up">
+            <div class="product-card__icon" aria-hidden="true">📄</div>
+            <h3 class="product-card__name">Döküman Yönetim Sistemi</h3>
+            <p class="product-card__desc">Kurumsal belge yaşam döngüsünü dijitalleştiren, sürüm kontrolü ve onay akışlı sistem.</p>
+            <span class="product-card__tag tag-navy">Kurumsal</span>
+          </article>
+
+          <article class="product-card animate-up">
+            <div class="product-card__icon" aria-hidden="true">💾</div>
+            <h3 class="product-card__name">SQL Yedekleyici</h3>
+            <p class="product-card__desc">Veritabanlarınızı otomatik olarak yedekleyen, güvenli saklayan ve raporlayan güçlü çözüm.</p>
+            <span class="product-card__tag tag-teal">Altyapı</span>
+          </article>
+
+          <article class="product-card animate-up">
+            <div class="product-card__icon" aria-hidden="true">🦷</div>
+            <h3 class="product-card__name">Diş Bilgi Sistemi Ek Modüller</h3>
+            <p class="product-card__desc">Mevcut diş bilgi sisteminize entegre edilebilir randevu, faturalama ve hasta takip modülleri.</p>
+            <span class="product-card__tag tag-blue">Sağlık</span>
+          </article>
+
+          <article class="product-card animate-up" style="background: linear-gradient(135deg, var(--navy-dark), var(--navy-mid)); border-color: transparent;">
+            <div class="product-card__icon" aria-hidden="true">🎯</div>
+            <h3 class="product-card__name" style="color: var(--white);">Özel Çözüm Geliştirme</h3>
+            <p class="product-card__desc" style="color: rgba(255,255,255,0.6);">İhtiyacınıza göre sıfırdan yazılım geliştiriyoruz. Projenizi konuşalım.</p>
+            <a href="iletisim.html" class="btn btn-teal" style="padding: 8px 18px; font-size: 0.8rem; margin-top: auto;">Teklif Al</a>
+          </article>
+        </div>
+
+        <div style="text-align: center; margin-top: 36px;">
+          <a href="kurumsal-cozumler.html" class="btn btn-ghost">Tüm Kurumsal Çözümleri Gör</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================
+         5. TİCARİ ÇÖZÜMLER
+         =================================================== -->
+    <section class="commercial" aria-labelledby="commercial-heading">
+      <div class="container">
+        <div class="commercial__grid">
+
+          <div class="commercial__content">
+            <span class="section-label">Ticari Yazılımlar</span>
+            <h2 class="section-title" id="commercial-heading">Ticari Çözümler</h2>
+            <p class="section-subtitle">
+              Perakende, gıda, inşaat ve sağlık gibi farklı sektörlerdeki ticari işletmeler için hazır ve özelleştirilebilir otomasyon çözümleri.
+            </p>
+            <p class="section-subtitle" style="margin-top: 16px;">
+              Nokta V4, mağazanızdan restoranınıza kadar tüm ticari operasyonlarınızı tek bir platformda yönetmenizi sağlar. Artık kiralama seçeneğiyle de erişilebilir.
+            </p>
+            <div class="commercial__cta">
+              <a href="ticari-cozumler.html" class="btn btn-primary">Tüm Ticari Çözümler</a>
+              <a href="iletisim.html" class="btn btn-ghost">Demo Talep Et</a>
+            </div>
+          </div>
+
+          <div class="commercial__list">
+            <article class="comm-card animate-up">
+              <div class="comm-card__icon" aria-hidden="true">🏪</div>
+              <h3 class="comm-card__name">Nokta Perakende Satış</h3>
+              <p class="comm-card__desc">Hızlı ve güvenilir POS sistemi. Stok, satış, raporlama tek ekranda.</p>
+            </article>
+            <article class="comm-card animate-up">
+              <div class="comm-card__icon" aria-hidden="true">🕐</div>
+              <h3 class="comm-card__name">Personel Devam Takip</h3>
+              <p class="comm-card__desc">Çalışan giriş-çıkış takibi, puantaj ve bordro hazırlık desteği.</p>
+            </article>
+            <article class="comm-card animate-up">
+              <div class="comm-card__icon" aria-hidden="true">🏗️</div>
+              <h3 class="comm-card__name">Yapı Denetim Otomasyonu</h3>
+              <p class="comm-card__desc">Kamu yapı denetim süreçleri için kapsamlı takip ve raporlama sistemi.</p>
+            </article>
+            <article class="comm-card animate-up">
+              <div class="comm-card__icon" aria-hidden="true">🍔</div>
+              <h3 class="comm-card__name">Fast Food Sistemi</h3>
+              <p class="comm-card__desc">Sipariş alma, mutfak takibi ve kasayı tek platformda yönetin.</p>
+            </article>
+            <article class="comm-card animate-up">
+              <div class="comm-card__icon" aria-hidden="true">🍽️</div>
+              <h3 class="comm-card__name">Lokanta Sistemi</h3>
+              <p class="comm-card__desc">Masa yönetimi, sipariş ve hesap takibini kolaylaştıran restoran yazılımı.</p>
+            </article>
+            <article class="comm-card animate-up">
+              <div class="comm-card__icon" aria-hidden="true">🚚</div>
+              <h3 class="comm-card__name">Alo Servis</h3>
+              <p class="comm-card__desc">Paket sipariş, teslimat takibi ve müşteri yönetimi çözümü.</p>
+            </article>
+            <article class="comm-card animate-up">
+              <div class="comm-card__icon" aria-hidden="true">🐟</div>
+              <h3 class="comm-card__name">Balık Hali Otomasyonu</h3>
+              <p class="comm-card__desc">Açık artırma, fiyatlandırma ve satış süreçlerine özel otomasyon sistemi.</p>
+            </article>
+            <article class="comm-card animate-up">
+              <div class="comm-card__icon" aria-hidden="true">🏥</div>
+              <h3 class="comm-card__name">Klinik Asistan</h3>
+              <p class="comm-card__desc">Özel klinikler için hasta randevu, takip ve muhasebe entegrasyonu.</p>
+            </article>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================
+         6. NEDEN TURCASOFT
+         =================================================== -->
+    <section class="why" aria-labelledby="why-heading">
+      <div class="why__bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Neden Biz?</span>
+          <h2 class="section-title" id="why-heading">Neden Turcasoft?</h2>
+          <p class="section-subtitle">
+            19 yılı aşkın deneyimimiz, sektör uzmanlığımız ve müşteri odaklı yaklaşımımızla fark yaratıyoruz.
+          </p>
+        </div>
+
+        <div class="why__grid">
+          <article class="why-card animate-up">
+            <div class="why-card__icon" aria-hidden="true">🏭</div>
+            <h3 class="why-card__title">%100 Yerli Teknoloji</h3>
+            <p class="why-card__text">
+              Tüm yazılımlarımız Türk mühendisler tarafından, Türkiye'nin ihtiyaç ve mevzuatına uygun olarak geliştirilmektedir. Veri güvenliğiniz ülke sınırları içinde.
+            </p>
+          </article>
+
+          <article class="why-card animate-up">
+            <div class="why-card__icon" aria-hidden="true">⚡</div>
+            <h3 class="why-card__title">Hızlı Kurulum &amp; Destek</h3>
+            <p class="why-card__text">
+              Uzaktan ve yerinde teknik destek ekibimiz, kurulum aşamasından sonrasına kadar her an yanınızda. Sorunlarınıza hızlı çözüm garantisi.
+            </p>
+          </article>
+
+          <article class="why-card animate-up">
+            <div class="why-card__icon" aria-hidden="true">🔧</div>
+            <h3 class="why-card__title">Özelleştirilebilir Yapı</h3>
+            <p class="why-card__text">
+              Her kurumun ihtiyacı farklıdır. Hazır çözümlerimizi ihtiyacınıza göre uyarlıyor, gerektiğinde sıfırdan özel yazılım geliştiriyoruz.
+            </p>
+          </article>
+
+          <article class="why-card animate-up">
+            <div class="why-card__icon" aria-hidden="true">📈</div>
+            <h3 class="why-card__title">Kanıtlanmış Deneyim</h3>
+            <p class="why-card__text">
+              2006'dan bu yana kamu, sağlık ve ticari sektörlerde yüzlerce başarılı kurulum. Referanslarımız güvenilirliğimizin kanıtıdır.
+            </p>
+          </article>
+
+          <article class="why-card animate-up">
+            <div class="why-card__icon" aria-hidden="true">🎓</div>
+            <h3 class="why-card__title">Ar-Ge Odaklı Gelişim</h3>
+            <p class="why-card__text">
+              OMÜ Teknopark bünyesinde sürdürdüğümüz Ar-Ge faaliyetleri ile ürünlerimizi sürekli geliştiriyor, geleceğin teknolojisini bugün sunuyoruz.
+            </p>
+          </article>
+
+          <article class="why-card animate-up">
+            <div class="why-card__icon" aria-hidden="true">🤝</div>
+            <h3 class="why-card__title">Uzun Vadeli Ortaklık</h3>
+            <p class="why-card__text">
+              Müşterilerimizi sadece bir satış değil, uzun vadeli bir iş ortağı olarak görüyoruz. Büyümenize paralel olarak çözümlerimiz de büyür.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================
+         7. BELGELER VE SERTİFİKALAR
+         =================================================== -->
+    <section class="certificates" aria-labelledby="cert-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Belgeler</span>
+          <h2 class="section-title" id="cert-heading">Belgeler &amp; Sertifikalar</h2>
+          <p class="section-subtitle">
+            Kalite standartlarına ve mevzuata uygunluğumuzu belgeleyen sertifikalar ve resmi belgelerimiz.
+          </p>
+        </div>
+
+        <div class="cert-grid">
+          <article class="cert-card animate-up">
+            <div class="cert-card__icon" aria-hidden="true">📜</div>
+            <h3 class="cert-card__title">ISO 9001:2015</h3>
+            <p class="cert-card__issuer">Kalite Yönetim Sistemi</p>
+            <span class="cert-card__year">Geçerli</span>
+          </article>
+
+          <article class="cert-card animate-up">
+            <div class="cert-card__icon" aria-hidden="true">🏛️</div>
+            <h3 class="cert-card__title">Teknokent Üyeliği</h3>
+            <p class="cert-card__issuer">OMÜ Teknopark / Samsun TGB</p>
+            <span class="cert-card__year">2006+</span>
+          </article>
+
+          <article class="cert-card animate-up">
+            <div class="cert-card__icon" aria-hidden="true">💼</div>
+            <h3 class="cert-card__title">Ticaret Sicil</h3>
+            <p class="cert-card__issuer">Turcasoft Yazılım San. ve Tic. Ltd. Şti.</p>
+            <span class="cert-card__year">Kayıtlı</span>
+          </article>
+
+          <article class="cert-card animate-up">
+            <div class="cert-card__icon" aria-hidden="true">🔐</div>
+            <h3 class="cert-card__title">KVKK Uyumu</h3>
+            <p class="cert-card__issuer">Kişisel Veri Koruma Mevzuatı</p>
+            <span class="cert-card__year">Uyumlu</span>
+          </article>
+        </div>
+
+        <div style="text-align: center; margin-top: 36px;">
+          <a href="belgeler.html" class="btn btn-ghost">Tüm Belgeleri Gör</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================
+         8. HABERLER
+         =================================================== -->
+    <section class="news" aria-labelledby="news-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-label">Güncel</span>
+          <h2 class="section-title" id="news-heading">Turcasoft Haberleri</h2>
+          <p class="section-subtitle">
+            Firma gündemimiz, yeni ürün lansmanları ve sektörel gelişmeler hakkında son haberler.
+          </p>
+        </div>
+
+        <div class="news__grid">
+          <article class="news-card animate-up">
+            <div class="news-card__thumb" aria-hidden="true">💻</div>
+            <div class="news-card__body">
+              <span class="news-card__category">Ürün Haberleri</span>
+              <h3 class="news-card__title">Nokta V4 Artık Kiralama ile Hizmete Sunuldu</h3>
+              <p class="news-card__excerpt">
+                Perakende satış yazılımımız Nokta V4, yüksek başlangıç maliyeti olmadan kiralama modeliyle tüm işletmelere açıldı. Aylık uygun fiyatlarla hemen kullanmaya başlayın.
+              </p>
+              <div class="news-card__footer">
+                <span class="news-card__date">2024</span>
+                <a href="haberler.html" class="news-card__read">Devamını Oku →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="news-card animate-up">
+            <div class="news-card__thumb" aria-hidden="true">🦷</div>
+            <div class="news-card__body">
+              <span class="news-card__category">Sağlık Yazılımları</span>
+              <h3 class="news-card__title">Diş Bilgi Sistemi Yeni Modüllerle Güncellendi</h3>
+              <p class="news-card__excerpt">
+                Diş klinikleri için geliştirdiğimiz DBYS platformuna randevu yönetimi, dijital röntgen entegrasyonu ve online hasta kaydı modülleri eklendi.
+              </p>
+              <div class="news-card__footer">
+                <span class="news-card__date">2024</span>
+                <a href="haberler.html" class="news-card__read">Devamını Oku →</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="news-card animate-up">
+            <div class="news-card__thumb" aria-hidden="true">🏛️</div>
+            <div class="news-card__body">
+              <span class="news-card__category">Kurumsal</span>
+              <h3 class="news-card__title">Samsun Teknopark'ta Ar-Ge Çalışmaları Devam Ediyor</h3>
+              <p class="news-card__excerpt">
+                OMÜ Teknopark bünyesinde yürüttüğümüz ar-ge projelerimizle yapay zeka destekli sağlık analitik modülü geliştirme sürecindeyiz.
+              </p>
+              <div class="news-card__footer">
+                <span class="news-card__date">2024</span>
+                <a href="haberler.html" class="news-card__read">Devamını Oku →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="news__more">
+          <a href="haberler.html" class="btn btn-ghost">Tüm Haberleri Gör</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================
+         9. İLETİŞİM CTA
+         =================================================== -->
+    <section class="contact-cta" aria-labelledby="cta-heading">
+      <div class="contact-cta__bg" aria-hidden="true"></div>
+      <div class="container">
+        <div class="contact-cta__inner">
+          <div>
+            <h2 class="contact-cta__title" id="cta-heading">
+              Projenizi Birlikte Hayata Geçirelim
+            </h2>
+            <p class="contact-cta__text">
+              Kurumunuza özel yazılım ihtiyaçlarınız için uzmanlarımızla görüşün. Demo talep edin, fiyat teklifi alın.
+            </p>
+            <div class="contact-info-mini" style="margin-top: 20px;">
+              <div class="contact-info-item">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.68A2 2 0 012 .91h3a2 2 0 012 1.72c.12.96.36 1.9.71 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.9.35 1.85.59 2.81.71A2 2 0 0122 16.92z"/>
+                </svg>
+                +90 362 437 28 20
+              </div>
+              <div class="contact-info-item">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/>
+                </svg>
+                Samsun Teknoloji Geliştirme Bölgesi, OMÜ Teknopark
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-cta__actions">
+            <a href="iletisim.html" class="btn btn-primary">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.68A2 2 0 012 .91h3a2 2 0 012 1.72c.12.96.36 1.9.71 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.9.35 1.85.59 2.81.71A2 2 0 0122 16.92z"/>
+              </svg>
+              İletişime Geç
+            </a>
+            <a href="iletisim.html" class="btn btn-outline">Demo Talep Et</a>
+            <a href="tel:+903624372820" class="btn btn-teal">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.68A2 2 0 012 .91h3a2 2 0 012 1.72c.12.96.36 1.9.71 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.9.35 1.85.59 2.81.71A2 2 0 0122 16.92z"/>
+              </svg>
+              Hemen Ara
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================================================
+       10. FOOTER
+       =================================================== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__top">
+
+        <!-- Marka -->
+        <div class="footer__brand">
+          <div class="footer__logo">
+            <div class="footer__logo-icon" aria-hidden="true">TS</div>
+            <span class="footer__logo-name">Turcasoft Yazılım</span>
+          </div>
+          <p class="footer__brand-desc">
+            Kamu, sağlık ve ticari işletmeler için %100 yerli, güvenilir yazılım çözümleri. 2006'dan bu yana Samsun'dan Türkiye'ye.
+          </p>
+          <div class="footer__contact-items">
+            <div class="footer__contact-item">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/>
+              </svg>
+              <span>Samsun TGB, OMÜ Teknopark, Aksu Mah. Yurt Sok. No:165/1 Atakum, Samsun</span>
+            </div>
+            <div class="footer__contact-item">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.68A2 2 0 012 .91h3a2 2 0 012 1.72c.12.96.36 1.9.71 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.9.35 1.85.59 2.81.71A2 2 0 0122 16.92z"/>
+              </svg>
+              <a href="tel:+903624372820">+90 362 437 28 20</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kurumsal -->
+        <div class="footer__col">
+          <h3 class="footer__col-title">Kurumsal</h3>
+          <ul>
+            <li><a href="hakkimizda.html">Hakkımızda</a></li>
+            <li><a href="belgeler.html">Belgeler &amp; Sertifikalar</a></li>
+            <li><a href="haberler.html">Haberler</a></li>
+            <li><a href="iletisim.html">İletişim</a></li>
+          </ul>
+        </div>
+
+        <!-- Çözümler -->
+        <div class="footer__col">
+          <h3 class="footer__col-title">Çözümler</h3>
+          <ul>
+            <li><a href="kurumsal-cozumler.html">Kurumsal Çözümler</a></li>
+            <li><a href="ticari-cozumler.html">Ticari Çözümler</a></li>
+            <li><a href="erp-cozumler.html">ERP &amp; Özel Çözümler</a></li>
+            <li><a href="iletisim.html">Özel Yazılım Talebi</a></li>
+          </ul>
+        </div>
+
+        <!-- Hızlı Linkler -->
+        <div class="footer__col">
+          <h3 class="footer__col-title">Ürünler</h3>
+          <ul>
+            <li><a href="kurumsal-cozumler.html#dis-bilgi">Diş Bilgi Sistemi</a></li>
+            <li><a href="ticari-cozumler.html#nokta">Nokta V4 POS</a></li>
+            <li><a href="kurumsal-cozumler.html#kalite">Kalite Yönetim</a></li>
+            <li><a href="ticari-cozumler.html#klinik">Klinik Asistan</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer__bottom">
+        <span>© <span id="current-year">2025</span> Turcasoft Yazılım Sanayi ve Ticaret Ltd. Şti. Tüm hakları saklıdır.</span>
+        <div class="footer__bottom-links">
+          <a href="#">Gizlilik Politikası</a>
+          <a href="#">KVKK Aydınlatma Metni</a>
+          <a href="#">Kullanım Koşulları</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Haberler | Turcasoft Yazılım</title>
+  <meta name="description" content="Turcasoft Yazılım'dan en güncel haberler, ürün lansmanları ve sektörel gelişmeler." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .animate-up { opacity: 0; transform: translateY(28px); transition: opacity 0.55s ease, transform 0.55s ease; }
+    .animate-up.visible { opacity: 1; transform: translateY(0); }
+    .news-full-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    .featured-news {
+      grid-column: span 3;
+      background: var(--white);
+      border: 1px solid var(--gray-200);
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      transition: all var(--transition);
+      margin-bottom: 16px;
+    }
+    .featured-news:hover { box-shadow: var(--shadow-xl); border-color: transparent; }
+    .featured-news__thumb {
+      background: linear-gradient(135deg, var(--navy), var(--blue-accent));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 5rem;
+      min-height: 280px;
+    }
+    .featured-news__body { padding: 40px; display: flex; flex-direction: column; gap: 12px; }
+    .featured-news__label { font-size: 0.72rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; color: var(--teal); }
+    .featured-news__title { font-size: 1.4rem; font-weight: 700; color: var(--navy-dark); line-height: 1.35; }
+    .featured-news__text { font-size: 0.9rem; color: var(--text-muted); line-height: 1.75; flex: 1; }
+    .featured-news__footer { display: flex; align-items: center; justify-content: space-between; padding-top: 16px; border-top: 1px solid var(--gray-100); }
+    .news-filter { display: flex; gap: 8px; margin-bottom: 32px; flex-wrap: wrap; }
+    .filter-btn { padding: 7px 18px; border-radius: 100px; font-size: 0.82rem; font-weight: 600; border: 1px solid var(--gray-300); color: var(--gray-600); background: var(--white); cursor: pointer; transition: all var(--transition); }
+    .filter-btn.active, .filter-btn:hover { background: var(--navy-dark); color: var(--white); border-color: var(--navy-dark); }
+    @media (max-width: 900px) {
+      .news-full-grid { grid-template-columns: 1fr 1fr; }
+      .featured-news { grid-column: span 2; grid-template-columns: 1fr; }
+      .featured-news__thumb { min-height: 200px; }
+    }
+    @media (max-width: 600px) {
+      .news-full-grid { grid-template-columns: 1fr; }
+      .featured-news { grid-column: span 1; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="navbar" role="banner">
+    <div class="container">
+      <div class="navbar__inner">
+        <a href="index.html" class="navbar__logo" aria-label="Turcasoft Ana Sayfa">
+          <div class="navbar__logo-icon" aria-hidden="true">TS</div>
+          <div class="navbar__logo-text"><span class="navbar__logo-name">Turcasoft</span><span class="navbar__logo-sub">Yazılım Sanayi</span></div>
+        </a>
+        <nav class="navbar__nav" role="navigation" aria-label="Ana Menü">
+          <div class="nav-item"><a href="index.html" class="nav-link">Ana Sayfa</a></div>
+          <div class="nav-item"><a href="hakkimizda.html" class="nav-link">Hakkımızda</a></div>
+          <div class="nav-item"><a href="kurumsal-cozumler.html" class="nav-link">Kurumsal Çözümler</a></div>
+          <div class="nav-item"><a href="ticari-cozumler.html" class="nav-link">Ticari Çözümler</a></div>
+          <div class="nav-item"><a href="erp-cozumler.html" class="nav-link">ERP &amp; Özel</a></div>
+          <div class="nav-item"><a href="belgeler.html" class="nav-link">Belgeler</a></div>
+          <div class="nav-item"><a href="haberler.html" class="nav-link active" aria-current="page">Haberler</a></div>
+          <div class="nav-item"><a href="iletisim.html" class="nav-link">İletişim</a></div>
+        </nav>
+        <div class="navbar__actions">
+          <a href="tel:+903624372820" class="navbar__phone">0362 437 28 20</a>
+          <a href="iletisim.html" class="btn btn-primary btn-nav">Demo Talep Et</a>
+        </div>
+        <button class="navbar__hamburger" aria-label="Menüyü aç"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-nav" aria-label="Mobil Menü" aria-hidden="true">
+    <a href="index.html">Ana Sayfa</a>
+    <a href="hakkimizda.html">Hakkımızda</a>
+    <a href="kurumsal-cozumler.html">Kurumsal Çözümler</a>
+    <a href="ticari-cozumler.html">Ticari Çözümler</a>
+    <a href="erp-cozumler.html">ERP &amp; Özel Çözümler</a>
+    <a href="belgeler.html">Belgeler &amp; Sertifikalar</a>
+    <a href="haberler.html">Haberler</a>
+    <a href="iletisim.html">İletişim</a>
+  </nav>
+
+  <main id="main-content">
+
+    <section class="page-hero">
+      <div class="container">
+        <span class="section-label page-hero__label">Güncel</span>
+        <h1 class="page-hero__title">Turcasoft Haberleri</h1>
+        <p class="page-hero__text">Firma gündemimiz, yeni ürün lansmanları ve sektörel gelişmeler hakkında son haberler.</p>
+      </div>
+    </section>
+
+    <section style="background: var(--gray-50); padding: 88px 0;">
+      <div class="container">
+
+        <div class="news-filter" role="group" aria-label="Haber Kategorileri">
+          <button class="filter-btn active">Tümü</button>
+          <button class="filter-btn">Ürün Haberleri</button>
+          <button class="filter-btn">Kurumsal</button>
+          <button class="filter-btn">Sağlık Yazılımları</button>
+          <button class="filter-btn">Etkinlikler</button>
+        </div>
+
+        <!-- Öne Çıkan -->
+        <article class="featured-news animate-up">
+          <div class="featured-news__thumb" aria-hidden="true">🏪</div>
+          <div class="featured-news__body">
+            <span class="featured-news__label">⭐ Öne Çıkan — Ürün Haberleri</span>
+            <h2 class="featured-news__title">Nokta V4 Artık Kiralama Modeliyle Hizmete Sunuldu</h2>
+            <p class="featured-news__text">
+              Perakende satış yazılımımız Nokta V4, artık yüksek başlangıç maliyeti olmadan aylık kiralama modeliyle küçük ve orta ölçekli işletmelerin de erişimine açıldı. Satın alma yerine kiralama tercihi; hem nakit akışını korur hem de yazılımın en güncel sürümünü kullanmanızı sağlar. Nokta V4'ün güçlü POS, stok yönetimi, müşteri takibi ve satış analitik modülleri artık tüm ticari işletmeler için erişilebilir hale geldi.
+            </p>
+            <div class="featured-news__footer">
+              <span style="font-size: 0.8rem; color: var(--gray-500);">2024 — Ürün Güncellemesi</span>
+              <a href="iletisim.html" class="btn btn-primary" style="padding: 9px 20px; font-size: 0.85rem;">Demo Talep Et</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Diğer haberler -->
+        <div class="news-full-grid">
+          <article class="news-card animate-up">
+            <div class="news-card__thumb" aria-hidden="true">🦷</div>
+            <div class="news-card__body">
+              <span class="news-card__category">Sağlık Yazılımları</span>
+              <h3 class="news-card__title">Diş Bilgi Sistemi Yeni Modüllerle Güncellendi</h3>
+              <p class="news-card__excerpt">Randevu yönetimi, dijital röntgen entegrasyonu ve online hasta kaydı modülleri eklenen DBYS, daha kapsamlı bir çözüm sunmaya başladı.</p>
+              <div class="news-card__footer">
+                <span class="news-card__date">2024</span>
+                <span class="news-card__read">Ürün Güncellemesi</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="news-card animate-up">
+            <div class="news-card__thumb" aria-hidden="true">🏛️</div>
+            <div class="news-card__body">
+              <span class="news-card__category">Kurumsal</span>
+              <h3 class="news-card__title">Samsun Teknopark'ta Ar-Ge Çalışmaları Sürüyor</h3>
+              <p class="news-card__excerpt">OMÜ Teknopark bünyesinde yürütülen ar-ge projelerimizle yapay zeka destekli sağlık analitik modülü geliştirme çalışmaları devam ediyor.</p>
+              <div class="news-card__footer">
+                <span class="news-card__date">2024</span>
+                <span class="news-card__read">Kurumsal Haber</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="news-card animate-up">
+            <div class="news-card__thumb" aria-hidden="true">📊</div>
+            <div class="news-card__body">
+              <span class="news-card__category">Ürün Haberleri</span>
+              <h3 class="news-card__title">Kalite Yönetim Sistemi v3 Yayınlandı</h3>
+              <p class="news-card__excerpt">Yenilenen arayüz, gelişmiş raporlama modülleri ve ISO 9001:2015 güncelleme uyumluluğu ile Kalite Yönetim Sistemi'nin yeni sürümü kullanıma sunuldu.</p>
+              <div class="news-card__footer">
+                <span class="news-card__date">2024</span>
+                <span class="news-card__read">Sürüm Güncellemesi</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="news-card animate-up">
+            <div class="news-card__thumb" aria-hidden="true">🏗️</div>
+            <div class="news-card__body">
+              <span class="news-card__category">Kamu Yazılımları</span>
+              <h3 class="news-card__title">Yapı Denetim Otomasyonu Yeni Mevzuata Uyarlandı</h3>
+              <p class="news-card__excerpt">Güncel yapı denetim mevzuatı değişikliklerine uyum için sistemimiz güncellendi. Yasal raporlar ve form şablonları revize edildi.</p>
+              <div class="news-card__footer">
+                <span class="news-card__date">2023</span>
+                <span class="news-card__read">Mevzuat Uyumu</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="news-card animate-up">
+            <div class="news-card__thumb" aria-hidden="true">🤝</div>
+            <div class="news-card__body">
+              <span class="news-card__category">Etkinlikler</span>
+              <h3 class="news-card__title">Samsun Yazılım Fuarı'nda Turcasoft Stantı</h3>
+              <p class="news-card__excerpt">Turcasoft Yazılım, Samsun'da düzenlenen teknoloji etkinliğinde ürün portföyünü ve yeni geliştirmelerini ziyaretçilerle buluşturdu.</p>
+              <div class="news-card__footer">
+                <span class="news-card__date">2023</span>
+                <span class="news-card__read">Etkinlik</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="news-card animate-up">
+            <div class="news-card__thumb" aria-hidden="true">💾</div>
+            <div class="news-card__body">
+              <span class="news-card__category">Güvenlik</span>
+              <h3 class="news-card__title">SQL Yedekleyici Bulut Depolama Desteği Kazandı</h3>
+              <p class="news-card__excerpt">SQL Yedekleyici aracımız artık yerel depolama yanı sıra güvenli bulut depolama seçeneği sunuyor. Verileriniz daha güvende.</p>
+              <div class="news-card__footer">
+                <span class="news-card__date">2023</span>
+                <span class="news-card__read">Ürün Güncellemesi</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <div class="footer__logo"><div class="footer__logo-icon" aria-hidden="true">TS</div><span class="footer__logo-name">Turcasoft Yazılım</span></div>
+          <p class="footer__brand-desc">Kamu, sağlık ve ticari işletmeler için %100 yerli yazılım çözümleri.</p>
+          <div class="footer__contact-items">
+            <div class="footer__contact-item"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg><span>OMÜ Teknopark, Aksu Mah. Yurt Sok. No:165/1 Atakum, Samsun</span></div>
+            <div class="footer__contact-item"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81a19.79 19.79 0 01-3.07-8.68A2 2 0 012 .91h3a2 2 0 012 1.72c.12.96.36 1.9.71 2.81a2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.9.35 1.85.59 2.81.71A2 2 0 0122 16.92z"/></svg><a href="tel:+903624372820">+90 362 437 28 20</a></div>
+          </div>
+        </div>
+        <div class="footer__col"><h3 class="footer__col-title">Kurumsal</h3><ul><li><a href="hakkimizda.html">Hakkımızda</a></li><li><a href="belgeler.html">Belgeler</a></li><li><a href="haberler.html">Haberler</a></li><li><a href="iletisim.html">İletişim</a></li></ul></div>
+        <div class="footer__col"><h3 class="footer__col-title">Çözümler</h3><ul><li><a href="kurumsal-cozumler.html">Kurumsal</a></li><li><a href="ticari-cozumler.html">Ticari</a></li><li><a href="erp-cozumler.html">ERP &amp; Özel</a></li></ul></div>
+        <div class="footer__col"><h3 class="footer__col-title">İletişim</h3><ul><li><a href="iletisim.html">Demo Talep Et</a></li><li><a href="tel:+903624372820">Bizi Arayın</a></li></ul></div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span id="current-year">2025</span> Turcasoft Yazılım Sanayi ve Ticaret Ltd. Şti.</span>
+        <div class="footer__bottom-links"><a href="#">Gizlilik Politikası</a><a href="#">KVKK</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
